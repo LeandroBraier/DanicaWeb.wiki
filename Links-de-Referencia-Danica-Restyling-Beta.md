@@ -1,4 +1,9 @@
+SEGUNDA VERSION SERVER DANICA
 
+http://www.danica.com.ar/cgi-bin/homebasenew.pl
+
+
+PRIMERA VERSION
 http://benteveo.tv/_danica-beta/danica/home.html 
 
 http://benteveo.tv/_danica-beta/danica/comunidad.html 
